@@ -1,0 +1,947 @@
+{
+ "batch": [
+  {
+   "event_id": "EVENT-0001",
+   "lead_id": "LEAD-0001",
+   "segment": "Small business",
+   "status": "closed",
+   "attempt": 1,
+   "http_status": 200,
+   "rule_id": "R4",
+   "routing_state": "CLOSED",
+   "owner": "No owner"
+  },
+  {
+   "event_id": "EVENT-0002",
+   "lead_id": "LEAD-0002",
+   "segment": "Enterprise",
+   "status": "pending",
+   "attempt": 1,
+   "http_status": 200,
+   "rule_id": "R7",
+   "routing_state": "FOLLOW_UP",
+   "owner": "Enterprise Account Executive"
+  },
+  {
+   "event_id": "EVENT-0003",
+   "lead_id": "LEAD-0003",
+   "segment": "Enterprise",
+   "status": "open",
+   "attempt": 1,
+   "http_status": 200,
+   "rule_id": "R6",
+   "routing_state": "ASSIGNED",
+   "owner": "Enterprise Account Executive"
+  },
+  {
+   "event_id": "EVENT-0004",
+   "lead_id": "LEAD-0004",
+   "segment": "Enterprise",
+   "status": "open",
+   "attempt": 2,
+   "http_status": 200,
+   "rule_id": "R6",
+   "routing_state": "ASSIGNED",
+   "owner": "Enterprise Account Executive"
+  },
+  {
+   "event_id": "EVENT-0005",
+   "lead_id": "LEAD-0005",
+   "segment": "Small business",
+   "status": "open",
+   "attempt": 1,
+   "http_status": 200,
+   "rule_id": "R6",
+   "routing_state": "ASSIGNED",
+   "owner": "SMB Sales Rep"
+  },
+  {
+   "event_id": "EVENT-0006",
+   "lead_id": "LEAD-0006",
+   "segment": "Mid-market",
+   "status": "closed",
+   "attempt": 1,
+   "http_status": 200,
+   "rule_id": "R4",
+   "routing_state": "CLOSED",
+   "owner": "No owner"
+  },
+  {
+   "event_id": "EVENT-0007",
+   "lead_id": "LEAD-0007",
+   "segment": "Small business",
+   "status": "closed",
+   "attempt": 1,
+   "http_status": 200,
+   "rule_id": "R4",
+   "routing_state": "CLOSED",
+   "owner": "No owner"
+  },
+  {
+   "event_id": "EVENT-0008",
+   "lead_id": "LEAD-0008",
+   "segment": "Small business",
+   "status": "pending",
+   "attempt": 2,
+   "http_status": 200,
+   "rule_id": "R7",
+   "routing_state": "FOLLOW_UP",
+   "owner": "SMB Sales Rep"
+  },
+  {
+   "event_id": "EVENT-0009",
+   "lead_id": "LEAD-0009",
+   "segment": "Enterprise",
+   "status": "closed",
+   "attempt": 2,
+   "http_status": 200,
+   "rule_id": "R4",
+   "routing_state": "CLOSED",
+   "owner": "No owner"
+  },
+  {
+   "event_id": "EVENT-0010",
+   "lead_id": "LEAD-0010",
+   "segment": "Mid-market",
+   "status": "open",
+   "attempt": 1,
+   "http_status": 200,
+   "rule_id": "R6",
+   "routing_state": "ASSIGNED",
+   "owner": "Mid-Market Account Executive"
+  },
+  {
+   "event_id": "EVENT-0011",
+   "lead_id": "LEAD-0011",
+   "segment": "Small business",
+   "status": "pending",
+   "attempt": 3,
+   "http_status": 200,
+   "rule_id": "R5",
+   "routing_state": "ESCALATED",
+   "owner": "SMB Team Lead"
+  },
+  {
+   "event_id": "EVENT-0012",
+   "lead_id": "LEAD-0012",
+   "segment": "Enterprise",
+   "status": "pending",
+   "attempt": 3,
+   "http_status": 200,
+   "rule_id": "R5",
+   "routing_state": "ESCALATED",
+   "owner": "Enterprise Sales Manager"
+  },
+  {
+   "event_id": "EVENT-0013",
+   "lead_id": "LEAD-0013",
+   "segment": "Mid-market",
+   "status": "open",
+   "attempt": 3,
+   "http_status": 200,
+   "rule_id": "R5",
+   "routing_state": "ESCALATED",
+   "owner": "Mid-Market Team Lead"
+  },
+  {
+   "event_id": "EVENT-0014",
+   "lead_id": "LEAD-0014",
+   "segment": "Small business",
+   "status": "closed",
+   "attempt": 2,
+   "http_status": 200,
+   "rule_id": "R4",
+   "routing_state": "CLOSED",
+   "owner": "No owner"
+  },
+  {
+   "event_id": "EVENT-0015",
+   "lead_id": "LEAD-0015",
+   "segment": "Mid-market",
+   "status": "closed",
+   "attempt": 3,
+   "http_status": 200,
+   "rule_id": "R4",
+   "routing_state": "CLOSED",
+   "owner": "No owner"
+  },
+  {
+   "event_id": "EVENT-0016",
+   "lead_id": "LEAD-0016",
+   "segment": "Small business",
+   "status": "pending",
+   "attempt": 3,
+   "http_status": 200,
+   "rule_id": "R5",
+   "routing_state": "ESCALATED",
+   "owner": "SMB Team Lead"
+  },
+  {
+   "event_id": "EVENT-0017",
+   "lead_id": "LEAD-0017",
+   "segment": "Mid-market",
+   "status": "pending",
+   "attempt": 3,
+   "http_status": 200,
+   "rule_id": "R5",
+   "routing_state": "ESCALATED",
+   "owner": "Mid-Market Team Lead"
+  },
+  {
+   "event_id": "EVENT-0018",
+   "lead_id": "LEAD-0018",
+   "segment": "Mid-market",
+   "status": "pending",
+   "attempt": 2,
+   "http_status": 200,
+   "rule_id": "R7",
+   "routing_state": "FOLLOW_UP",
+   "owner": "Mid-Market Account Executive"
+  },
+  {
+   "event_id": "EVENT-0019",
+   "lead_id": "LEAD-0019",
+   "segment": "Mid-market",
+   "status": "closed",
+   "attempt": 3,
+   "http_status": 200,
+   "rule_id": "R4",
+   "routing_state": "CLOSED",
+   "owner": "No owner"
+  },
+  {
+   "event_id": "EVENT-0020",
+   "lead_id": "LEAD-0020",
+   "segment": "Enterprise",
+   "status": "closed",
+   "attempt": 1,
+   "http_status": 200,
+   "rule_id": "R4",
+   "routing_state": "CLOSED",
+   "owner": "No owner"
+  },
+  {
+   "event_id": "EVENT-0021",
+   "lead_id": "LEAD-0021",
+   "segment": "Small business",
+   "status": "pending",
+   "attempt": 2,
+   "http_status": 200,
+   "rule_id": "R7",
+   "routing_state": "FOLLOW_UP",
+   "owner": "SMB Sales Rep"
+  },
+  {
+   "event_id": "EVENT-0022",
+   "lead_id": "LEAD-0022",
+   "segment": "Enterprise",
+   "status": "open",
+   "attempt": 1,
+   "http_status": 200,
+   "rule_id": "R6",
+   "routing_state": "ASSIGNED",
+   "owner": "Enterprise Account Executive"
+  },
+  {
+   "event_id": "EVENT-0023",
+   "lead_id": "LEAD-0023",
+   "segment": "Enterprise",
+   "status": "pending",
+   "attempt": 1,
+   "http_status": 200,
+   "rule_id": "R7",
+   "routing_state": "FOLLOW_UP",
+   "owner": "Enterprise Account Executive"
+  },
+  {
+   "event_id": "EVENT-0024",
+   "lead_id": "LEAD-0024",
+   "segment": "Mid-market",
+   "status": "closed",
+   "attempt": 2,
+   "http_status": 200,
+   "rule_id": "R4",
+   "routing_state": "CLOSED",
+   "owner": "No owner"
+  }
+ ],
+ "batch_crm": 24,
+ "batch_notes": 15,
+ "tests": [
+  {
+   "test_id": "T01",
+   "test_case": "Normal input",
+   "expected": "HTTP 200 | R6 | ASSIGNED | CRM +1 | notify +1",
+   "observed": "HTTP 200 | R6 | ASSIGNED | CRM +1 | notify +1",
+   "request": "{\"event_id\": \"TEST-01\", \"lead_id\": \"LEAD-01\", \"segment\": \"Enterprise\", \"status\": \"open\", \"attempt\": 1}",
+   "response": "{\"rule_id\": \"R6\", \"routing_state\": \"ASSIGNED\", \"owner\": \"Enterprise Account Executive\"}",
+   "log_rows": "64-66"
+  },
+  {
+   "test_id": "T02",
+   "test_case": "Missing input (segment blank)",
+   "expected": "HTTP 422 | R1 | NEEDS_REVIEW | CRM +0 | notify +0",
+   "observed": "HTTP 422 | R1 | NEEDS_REVIEW | CRM +0 | notify +0",
+   "request": "{\"event_id\": \"TEST-02\", \"lead_id\": \"LEAD-02\", \"segment\": \"\", \"status\": \"open\", \"attempt\": 1}",
+   "response": "{\"rule_id\": \"R1\", \"routing_state\": \"NEEDS_REVIEW\", \"owner\": \"Operations Reviewer\"}",
+   "log_rows": "67-67"
+  },
+  {
+   "test_id": "T03",
+   "test_case": "Constraint violation (attempt = 4)",
+   "expected": "HTTP 422 | R2 | NEEDS_REVIEW | CRM +0 | notify +0",
+   "observed": "HTTP 422 | R2 | NEEDS_REVIEW | CRM +0 | notify +0",
+   "request": "{\"event_id\": \"TEST-03\", \"lead_id\": \"LEAD-03\", \"segment\": \"Enterprise\", \"status\": \"open\", \"attempt\": 4}",
+   "response": "{\"rule_id\": \"R2\", \"routing_state\": \"NEEDS_REVIEW\", \"owner\": \"Operations Reviewer\"}",
+   "log_rows": "68-68"
+  },
+  {
+   "test_id": "T04",
+   "test_case": "Empty request body",
+   "expected": "HTTP 400 | - | - | CRM +0 | notify +0",
+   "observed": "HTTP 400 | - | - | CRM +0 | notify +0",
+   "request": "",
+   "response": "{\"error\": \"empty body\"}",
+   "log_rows": "69-69"
+  },
+  {
+   "test_id": "T05",
+   "test_case": "Broken JSON",
+   "expected": "HTTP 400 | - | - | CRM +0 | notify +0",
+   "observed": "HTTP 400 | - | - | CRM +0 | notify +0",
+   "request": "{\"event_id\":",
+   "response": "{\"error\": \"invalid JSON\"}",
+   "log_rows": "70-70"
+  },
+  {
+   "test_id": "T06",
+   "test_case": "Duplicate delivery (T01 sent again)",
+   "expected": "HTTP 409 | R3 | NEEDS_REVIEW | CRM +0 | notify +0",
+   "observed": "HTTP 409 | R3 | NEEDS_REVIEW | CRM +0 | notify +0",
+   "request": "{\"event_id\": \"TEST-01\", \"lead_id\": \"LEAD-01\", \"segment\": \"Enterprise\", \"status\": \"open\", \"attempt\": 1}",
+   "response": "{\"rule_id\": \"R3\", \"routing_state\": \"NEEDS_REVIEW\", \"owner\": \"Operations Reviewer\"}",
+   "log_rows": "71-71"
+  },
+  {
+   "test_id": "T07",
+   "test_case": "Closed lead: no notification",
+   "expected": "HTTP 200 | R4 | CLOSED | CRM +1 | notify +0",
+   "observed": "HTTP 200 | R4 | CLOSED | CRM +1 | notify +0",
+   "request": "{\"event_id\": \"TEST-07\", \"lead_id\": \"LEAD-07\", \"segment\": \"Enterprise\", \"status\": \"closed\", \"attempt\": 1}",
+   "response": "{\"rule_id\": \"R4\", \"routing_state\": \"CLOSED\", \"owner\": \"No owner\"}",
+   "log_rows": "72-73"
+  },
+  {
+   "test_id": "T08",
+   "test_case": "Escalation at attempt 3",
+   "expected": "HTTP 200 | R5 | ESCALATED | CRM +1 | notify +1",
+   "observed": "HTTP 200 | R5 | ESCALATED | CRM +1 | notify +1",
+   "request": "{\"event_id\": \"TEST-08\", \"lead_id\": \"LEAD-08\", \"segment\": \"Enterprise\", \"status\": \"pending\", \"attempt\": 3}",
+   "response": "{\"rule_id\": \"R5\", \"routing_state\": \"ESCALATED\", \"owner\": \"Enterprise Sales Manager\"}",
+   "log_rows": "74-76"
+  },
+  {
+   "test_id": "T09",
+   "test_case": "CRM outage (simulated)",
+   "expected": "HTTP 502 | - | - | CRM +0 | notify +0",
+   "observed": "HTTP 502 | - | - | CRM +0 | notify +0",
+   "request": "{\"event_id\": \"TEST-09\", \"lead_id\": \"LEAD-09\", \"segment\": \"Enterprise\", \"status\": \"open\", \"attempt\": 1}",
+   "response": "{\"error\": \"CRM unavailable, send again\"}",
+   "log_rows": "77-78"
+  },
+  {
+   "test_id": "T10",
+   "test_case": "Retry after outage",
+   "expected": "HTTP 200 | R6 | ASSIGNED | CRM +1 | notify +1",
+   "observed": "HTTP 200 | R6 | ASSIGNED | CRM +1 | notify +1",
+   "request": "{\"event_id\": \"TEST-09\", \"lead_id\": \"LEAD-09\", \"segment\": \"Enterprise\", \"status\": \"open\", \"attempt\": 1}",
+   "response": "{\"rule_id\": \"R6\", \"routing_state\": \"ASSIGNED\", \"owner\": \"Enterprise Account Executive\"}",
+   "log_rows": "79-81"
+  },
+  {
+   "test_id": "T11",
+   "test_case": "Wrong endpoint",
+   "expected": "HTTP 404 | - | - | CRM +0 | notify +0",
+   "observed": "HTTP 404 | - | - | CRM +0 | notify +0",
+   "request": "{\"event_id\": \"TEST-11\", \"lead_id\": \"LEAD-11\", \"segment\": \"Enterprise\", \"status\": \"open\", \"attempt\": 1}",
+   "response": "{\"error\": \"not found\"}",
+   "log_rows": "82-82"
+  }
+ ],
+ "log": [
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0001",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0001\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0001",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R4\", \"routing_state\": \"CLOSED\", \"owner\": \"No owner\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0002",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0002\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0002",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0002",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R7\", \"routing_state\": \"FOLLOW_UP\", \"owner\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0003",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0003\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0003",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0003",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R6\", \"routing_state\": \"ASSIGNED\", \"owner\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0004",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0004\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0004",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0004",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R6\", \"routing_state\": \"ASSIGNED\", \"owner\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0005",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0005\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0005",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"SMB Sales Rep\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0005",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R6\", \"routing_state\": \"ASSIGNED\", \"owner\": \"SMB Sales Rep\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0006",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0006\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0006",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R4\", \"routing_state\": \"CLOSED\", \"owner\": \"No owner\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0007",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0007\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0007",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R4\", \"routing_state\": \"CLOSED\", \"owner\": \"No owner\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0008",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0008\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0008",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"SMB Sales Rep\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0008",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R7\", \"routing_state\": \"FOLLOW_UP\", \"owner\": \"SMB Sales Rep\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0009",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0009\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0009",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R4\", \"routing_state\": \"CLOSED\", \"owner\": \"No owner\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0010",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0010\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0010",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Mid-Market Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0010",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R6\", \"routing_state\": \"ASSIGNED\", \"owner\": \"Mid-Market Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0011",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0011\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0011",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"SMB Team Lead\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0011",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R5\", \"routing_state\": \"ESCALATED\", \"owner\": \"SMB Team Lead\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0012",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0012\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0012",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Enterprise Sales Manager\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0012",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R5\", \"routing_state\": \"ESCALATED\", \"owner\": \"Enterprise Sales Manager\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0013",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0013\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0013",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Mid-Market Team Lead\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0013",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R5\", \"routing_state\": \"ESCALATED\", \"owner\": \"Mid-Market Team Lead\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0014",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0014\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0014",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R4\", \"routing_state\": \"CLOSED\", \"owner\": \"No owner\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0015",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0015\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0015",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R4\", \"routing_state\": \"CLOSED\", \"owner\": \"No owner\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0016",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0016\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0016",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"SMB Team Lead\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0016",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R5\", \"routing_state\": \"ESCALATED\", \"owner\": \"SMB Team Lead\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0017",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0017\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0017",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Mid-Market Team Lead\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0017",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R5\", \"routing_state\": \"ESCALATED\", \"owner\": \"Mid-Market Team Lead\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0018",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0018\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0018",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Mid-Market Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0018",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R7\", \"routing_state\": \"FOLLOW_UP\", \"owner\": \"Mid-Market Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0019",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0019\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0019",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R4\", \"routing_state\": \"CLOSED\", \"owner\": \"No owner\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0020",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0020\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0020",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R4\", \"routing_state\": \"CLOSED\", \"owner\": \"No owner\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0021",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0021\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0021",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"SMB Sales Rep\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0021",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R7\", \"routing_state\": \"FOLLOW_UP\", \"owner\": \"SMB Sales Rep\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0022",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0022\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0022",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0022",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R6\", \"routing_state\": \"ASSIGNED\", \"owner\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0023",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0023\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "EVENT-0023",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0023",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R7\", \"routing_state\": \"FOLLOW_UP\", \"owner\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "EVENT-0024",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-0024\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "EVENT-0024",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R4\", \"routing_state\": \"CLOSED\", \"owner\": \"No owner\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "TEST-01",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-01\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "TEST-01",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "TEST-01",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R6\", \"routing_state\": \"ASSIGNED\", \"owner\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "TEST-02",
+   "http_status": 422,
+   "response": "{\"rule_id\": \"R1\", \"routing_state\": \"NEEDS_REVIEW\", \"owner\": \"Operations Reviewer\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "TEST-03",
+   "http_status": 422,
+   "response": "{\"rule_id\": \"R2\", \"routing_state\": \"NEEDS_REVIEW\", \"owner\": \"Operations Reviewer\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "",
+   "http_status": 400,
+   "response": "{\"error\": \"empty body\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "",
+   "http_status": 400,
+   "response": "{\"error\": \"invalid JSON\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "TEST-01",
+   "http_status": 409,
+   "response": "{\"rule_id\": \"R3\", \"routing_state\": \"NEEDS_REVIEW\", \"owner\": \"Operations Reviewer\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "TEST-07",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-07\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "TEST-07",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R4\", \"routing_state\": \"CLOSED\", \"owner\": \"No owner\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "TEST-08",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-08\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "TEST-08",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Enterprise Sales Manager\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "TEST-08",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R5\", \"routing_state\": \"ESCALATED\", \"owner\": \"Enterprise Sales Manager\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "TEST-09",
+   "http_status": 503,
+   "response": "{\"error\": \"simulated CRM outage\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "TEST-09",
+   "http_status": 502,
+   "response": "{\"error\": \"CRM unavailable, send again\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/crm/leads",
+   "event_id": "TEST-09",
+   "http_status": 201,
+   "response": "{\"saved\": \"LEAD-09\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/mock/notify",
+   "event_id": "TEST-09",
+   "http_status": 202,
+   "response": "{\"queued_for\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/lead",
+   "event_id": "TEST-09",
+   "http_status": 200,
+   "response": "{\"rule_id\": \"R6\", \"routing_state\": \"ASSIGNED\", \"owner\": \"Enterprise Account Executive\"}"
+  },
+  {
+   "method": "POST",
+   "endpoint": "/webhook/unknown",
+   "event_id": "",
+   "http_status": 404,
+   "response": "{\"error\": \"not found\"}"
+  }
+ ]
+}
